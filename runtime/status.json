@@ -1,15 +1,26 @@
 {
-  "generated_at": "2026-12-28T13:25:23+00:00",
+  "generated_at": "2026-12-29T13:15:08+00:00",
   "symbol": "GLD",
   "enabled": true,
   "kill_switch_tripped": false,
-  "date": "2026-12-24",
-  "price": 400.0799865722656,
-  "signal_close": 332.44000244140625,
-  "flat_reason": "price 400.08 is below its 200d trend gate -- flat is the strategy's decision, not an error",
-  "mark": null,
-  "spot": null,
-  "as_of": "2026-12-28T13:25:23+00:00",
+  "date": "2026-12-28",
+  "price": 329.05999755859375,
+  "signal_close": 329.0199890136719,
+  "flat_reason": "price 329.06 is below its 200d trend gate -- flat is the strategy's decision, not an error",
+  "mark": {
+    "price": 329.06,
+    "as_of": "2026-12-28T15:59:00-05:00",
+    "source": "yfinance 1m bar",
+    "is_intraday": false,
+    "market_open": false,
+    "age_minutes": 976.1
+  },
+  "spot": {
+    "spot_xau_usd": 3592.070068,
+    "updated_at": "2026-12-29T13:14:53Z",
+    "source": "gold-api.com"
+  },
+  "as_of": "2026-12-29T13:15:08+00:00",
   "target_exposure": 0.0,
   "mechanical_target": 0.0,
   "von_multiplier": 1.0,
@@ -26,7 +37,7 @@
   "von": null,
   "von_error": "von venv python not found at /Users/ibrahimmemon/vendor-mlx/von-mlx/.venv/bin/python",
   "inputs": {
-    "vol_21d_ann": 0.24461978754312866,
+    "vol_21d_ann": 0.24698361830572874,
     "tsmom": -0.5,
     "above_ma200": false,
     "real_yield_support": true,
@@ -79,12 +90,12 @@
     "total_pl_abs": 0.0,
     "total_pl_pct": 0.0,
     "shares": 0.0,
-    "ledger_events": 5,
+    "ledger_events": 6,
     "fills": 0,
     "mark_source": "no position",
     "intraday_marks": false,
     "first_fill_ts": null,
     "last_fill_ts": null,
-    "generated_at": "2026-12-28T13:25:23.798856+00:00"
+    "generated_at": "2026-12-29T13:15:08.631437+00:00"
   }
 }
